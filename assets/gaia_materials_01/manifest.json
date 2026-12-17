@@ -1,0 +1,37 @@
+{
+  "upgrade": "GAIA_MATERIALS_01",
+  "status": "candidate",
+  "created_utc": "2026-12-17T02:29:56.982873+00:00",
+  "width": 1024,
+  "height": 1024,
+  "layers": 2,
+  "mips": 11,
+  "format": "RGBA8 sRGB",
+  "layout": "layer-major, mip ascending, tightly packed",
+  "bytes": 11184808,
+  "sha256": "6b5eb71d93f53fdcf89a2d15da4fed4ee07b18f904c121224fcd51a2c11c795e",
+  "sources": [
+    {
+      "material": "forest",
+      "file": "forrest_ground_01_diff_2k.jpg",
+      "sha256": "e4d557ff61a0b42712a58e8a2e91c6010738977d4e172b7af47abd7d406ae735",
+      "source_size": [
+        2048,
+        2048
+      ],
+      "license": "not_verified",
+      "color_space": "assumed_sRGB_color_map"
+    },
+    {
+      "material": "pebbles",
+      "file": "ganges_river_pebbles_diff_2k.jpg",
+      "sha256": "4284c19b6a546c8536a2d5383e5dcdbbae83ab6c2c337c7a0fb25284b0bea419",
+      "source_size": [
+        2048,
+        2048
+      ],
+      "license": "not_verified",
+      "color_space": "assumed_sRGB_color_map"
+    }
+  ]
+}

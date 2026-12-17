@@ -1,0 +1,21 @@
+{
+  "clip": "Bird|air_fly_A0",
+  "duration": 1,
+  "views": 16,
+  "frames": 16,
+  "cell": 192,
+  "elevation": 17,
+  "alpha_mismatch": 0,
+  "front": "+Z",
+  "angle": "atan2(x,z)",
+  "layout": "row=view,column=frame",
+  "version": 1,
+  "atlas_width": 3072,
+  "atlas_height": 3072,
+  "albedo_space": "srgb",
+  "normal_space": "view_xyz",
+  "source_sha256": "57a98aee487c1fb343999864b4d4855afa22414ce5abd6d51b35a820232ff749",
+  "three_revision": 170,
+  "atlas.png_sha256": "79cfa8edaf7ebc696d0de4498d04cc842426f6f0b2f46b9e43bd27a46cdb5bdc",
+  "normal.png_sha256": "c12b825b5d7463d3a9d85ef6b2ad44d489e3881aff3921232fda5993a7d42ce2"
+}

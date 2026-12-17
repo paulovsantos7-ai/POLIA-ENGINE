@@ -1,0 +1,32 @@
+[
+  {
+    "source": "realistic_palm_tree_free.glb",
+    "clip": "__static__",
+    "frames": 1,
+    "cols": 1,
+    "rows": 1,
+    "cell": 512,
+    "atlas_width": 512,
+    "atlas_height": 512,
+    "mode": "albedo",
+    "duration": 1,
+    "version": 2,
+    "color_space": "srgb",
+    "normal_space": null
+  },
+  {
+    "source": "realistic_palm_tree_free.glb",
+    "clip": "__static__",
+    "frames": 1,
+    "cols": 1,
+    "rows": 1,
+    "cell": 512,
+    "atlas_width": 512,
+    "atlas_height": 512,
+    "mode": "normal",
+    "duration": 1,
+    "version": 2,
+    "color_space": "linear",
+    "normal_space": "view_xyz"
+  }
+]

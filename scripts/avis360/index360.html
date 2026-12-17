@@ -1,0 +1,14 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>AVIS 360</title><style>body{background:#141e26;color:#ddd;font:16px sans-serif;padding:32px}button{padding:12px}pre{white-space:pre-wrap}canvas{background:#45505b}</style><h1>AVIS 360 — 16 vistas × 16 frames</h1><p>Gera os atlas novos sem alterar o GLB nem o atlas legado. Mantenha esta aba aberta.</p><button id="start">Gerar atlas direcional</button><div id="preview"></div><pre id="log"></pre><script type="importmap">{"imports":{"three":"./three/build/three.module.js","three/addons/":"./three/examples/jsm/"}}</script><script type="module">
+    const button = document.getElementById("start");
+    const log = document.getElementById("log");
+    button.disabled = true;
+    log.textContent = "Carregando Three.js...";
+    try {
+        await import("./bake360.mjs");
+        log.textContent = "AVIS 360 READY";
+        button.disabled = false;
+    } catch (e) {
+        log.textContent = "ERRO: " + e.stack;
+        console.error(e);
+    }
+    </script></html>

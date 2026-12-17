@@ -1,0 +1,29 @@
+{
+  "source_sha256": "4bcaa3d80c4fdde168e8af439e1324ef3e7a50862652c5704e27b4ee4e658cd3",
+  "three_revision": "170",
+  "azimuth": 0,
+  "elevation": 1,
+  "model_rotation_degrees": {
+    "yaw": 0,
+    "pitch": 0,
+    "roll": 0,
+    "order": "YXZ"
+  },
+  "zoom": 1,
+  "feather_cutoff": 0.22534563415047404,
+  "alpha_mismatch": 0,
+  "repair": {
+    "holes": 0,
+    "pixels": 0,
+    "roi": null,
+    "maxArea": 0
+  },
+  "coverage_policy": "glTF OPAQUE forced alpha 1; MASK shared predicate; optional bounded ROI repair; no silhouette fill",
+  "appearance": {
+    "version": 1,
+    "preview_style": "original",
+    "style_baked": false,
+    "albedo_overrides": []
+  },
+  "status": "candidate_not_visually_approved"
+}
